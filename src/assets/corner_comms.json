@@ -950,9 +950,9 @@
   "AFO": {
     "algs": [
       "[U D' R U: [R' U' R, D]]",
-      "[U2 D R' U: [R U' R', D]]",
-      "[R' F R D': [R D R', U]]",
       "[D' R' F R: [R D R', U]]",
+      "[R' F R D': [R D R', U]]",
+      "[U2 D R' U: [R U' R', D]]",
       "[F R D': [R D R', U]]",
       "[U R U R': [R' D2 R, U]]",
       "z x R2 D2 R U R' D2 R U' l z'",
@@ -1057,7 +1057,6 @@
       "[U R U: [R' U' R, D]]",
       "[R' F R: [R D R', U]]",
       "[U' R2 U, L]",
-      "[U' R U' R': [D, R' U R]]",
       "[r': [L', U R U']]",
       "[z: [R' D2 R, U]]"
     ],
@@ -1201,8 +1200,9 @@
       "[R' B2 R, F2]",
       "[x: [R' D2 R, U2]]",
       "[U' R U' R': [R' D' R, U2]]",
-      "[U2 D' R' U: [R U' R', D]]",
+      "[D R' F R: [R D R', U]]",
       "[F' R: [U, R D2 R']]",
+      "[U2 D' R' U: [R U' R', D]]",
       "[R' F2 R D': [R' D R, U2]]",
       "[y: [L2, U R U']]",
       "[U D' R U R': [R' D R, U]]",
@@ -1861,8 +1861,7 @@
   "ANP": {
     "algs": [
       "[D R' D': [R U' R', D2]]",
-      "[R B R' U D: [R' D' R, U2]]",
-      "[R' F' R U R' D: [D, R U' R']]"
+      "[R B R' U D: [R' D' R, U2]]"
     ],
     "buffers": {
       "UFL": [
@@ -1952,8 +1951,7 @@
     "algs": [
       "[R U': [D, R U R']]",
       "[U' R D: [D, R' U' R]]",
-      "[U' R' F' R: [R D R', U']]",
-      "[R D: [D, R' U2 R]]"
+      "[U' R' F' R: [R D R', U']]"
     ],
     "buffers": {
       "UFL": [
@@ -2048,8 +2046,7 @@
     "algs": [
       "[R D: [R' D' R, U']]",
       "[U' R U, L']",
-      "[U': [R, U r' F']]",
-      "[F': [D, R U R']]"
+      "[U': [R, U r' F']]"
     ],
     "buffers": {
       "UFL": [
@@ -2444,6 +2441,7 @@
       "[D' R: [R U' R', D]]",
       "[U' R U, L2]",
       "[U' R2 U': [R' U R, D']]",
+      "[R2 U' R: [U, R D' R']]",
       "[D' R B': [R U' R', D]]"
     ],
     "buffers": {
@@ -2635,8 +2633,7 @@
   "APN": {
     "algs": [
       "[D R' D: [R U' R', D2]]",
-      "[R B R' U' D: [R' D' R, U2]]",
-      "[R' F' R U R' D: [R U' R', D]]"
+      "[R B R' U' D: [R' D' R, U2]]"
     ],
     "buffers": {
       "UFL": [
@@ -3147,8 +3144,8 @@
     "algs": [
       "[U R': [D', R' U R]]",
       "[R' U: [D', R' U R]]",
-      "[R': [D', R' U2 R]]",
       "[R' U' D': [D', R U R']]",
+      "[R': [D', R' U2 R]]",
       "[y: [L2, U R' U']]"
     ],
     "buffers": {
@@ -3749,8 +3746,7 @@
     "algs": [
       "[R U': [R U R', D]]",
       "[U' R D: [R' U' R, D]]",
-      "[U' R' F' R: [U', R D R']]",
-      "[R D: [R' U2 R, D]]"
+      "[U' R' F' R: [U', R D R']]"
     ],
     "buffers": {
       "UFL": [
@@ -4300,8 +4296,7 @@
   "ATY": {
     "algs": [
       "[D' R' D': [R U' R', D2]]",
-      "[D R' U R: [R D' R', U]]",
-      "[U' R U R' U': [R U R', D']]"
+      "[D R' U R: [R D' R', U]]"
     ],
     "buffers": {
       "UFL": [
@@ -4406,8 +4401,8 @@
   "AWE": {
     "algs": [
       "[U' D' R: [U2, R D' R']]",
-      "[U' R: [U2, R D2 R']]",
       "[U' R U' D: [R' D' R, U2]]",
+      "[U' R: [U2, R D2 R']]",
       "[R' U' R U' D: [R' D' R, U2]]",
       "[x U R': [R' D2 R, U2]]"
     ],
@@ -5036,9 +5031,9 @@
   "AXQ": {
     "algs": [
       "[U R': [R' U R, D']]",
+      "[R' U' D': [R U R', D']]",
       "[R': [R' U2 R, D']]",
       "[R' U: [R' U R, D']]",
-      "[R' U' D': [R U R', D']]",
       "[y: [U R' U', L2]]"
     ],
     "buffers": {
@@ -5349,8 +5344,7 @@
     "algs": [
       "[R D: [U', R' D' R]]",
       "[L', U' R U]",
-      "[U': [U r' F', R]]",
-      "[F': [R U R', D]]"
+      "[U': [U r' F', R]]"
     ],
     "buffers": {
       "UFL": [
@@ -5386,6 +5380,7 @@
       "[D' R: [D, R U' R']]",
       "[L2, U' R U]",
       "[U' R2 U': [D', R' U R]]",
+      "[R2 U' R: [R D' R', U]]",
       "[D' R B': [D, R U' R']]"
     ],
     "buffers": {
@@ -5535,8 +5530,7 @@
   "AYT": {
     "algs": [
       "[D' R' D: [R U' R', D2]]",
-      "[D R' U R: [U, R D' R']]",
-      "[U' R U R' U': [D', R U R']]"
+      "[D R' U R: [U, R D' R']]"
     ],
     "buffers": {
       "UFL": [
@@ -6016,6 +6010,7 @@
       "[U' R' F: [R D' R D R2, F]]",
       "[F' R U R': [R' D2 R, U']]",
       "[U' D R U': [F2, U R' U' R]]",
+      "[f' R U R': [R' D2 R, U']]",
       "[z' R: [R2 U R2 U' R2, D2]]"
     ],
     "buffers": {
@@ -6049,7 +6044,7 @@
       "[U' D: [R U' R', D]]",
       "[U D': [D', R' U' R]]",
       "[U R B R': [U, R' D R]]",
-      "[U': [r' F' r, D]]",
+      "[R' D: [R U2 R', D]]",
       "[y': [R U' R', D]]"
     ],
     "buffers": {
@@ -6081,9 +6076,9 @@
     "algs": [
       "[D' R' D': [R D R', U]]",
       "[D': [U R' U', L]]",
-      "[f U: [R D' R', U]]",
       "[R F R' U: [R D' R', U]]",
       "[D R D: [U2, R' D' R]]",
+      "[f U: [R D' R', U]]",
       "[R D' R' D': [R D R', U]]",
       "[U' D R D: [U', R' D' R]]",
       "[F: [L' D' L, U]]",
@@ -6642,6 +6637,7 @@
       "[U' D' R: [R U' R', D2]]",
       "[U' R' F: [F, R D' R D R2]]",
       "[U2 F': [D2, R U' R']]",
+      "[f' R U R': [U', R' D2 R]]",
       "[z' R: [D2, R2 U R2 U' R2]]"
     ],
     "buffers": {
@@ -6951,7 +6947,7 @@
       "[U' D: [D, R U' R']]",
       "[U D': [R' U' R, D']]",
       "[U R B R': [R' D R, U]]",
-      "[U': [D, r' F' r]]",
+      "[R' D: [D, R U2 R']]",
       "[y': [D, R U' R']]"
     ],
     "buffers": {
@@ -7240,8 +7236,8 @@
     "algs": [
       "[D' R' D': [U, R D R']]",
       "[D': [L, U R' U']]",
-      "[f U: [U, R D' R']]",
       "[D R D: [R' D' R, U2]]",
+      "[f U: [U, R D' R']]",
       "[R D' R' D': [U, R D R']]",
       "[R F R' U: [U, R D' R']]",
       "[U' D R D: [R' D' R, U']]",
@@ -8305,7 +8301,6 @@
       "[R, D' L2 D]",
       "[R, D' r2 U]",
       "[R2 U R': [R' D' R, U']]",
-      "[D' F': [U2, R' D' R]]",
       "[z': [U, R' D2 R]]",
       "[z: [D, L' U2 L]]"
     ],
@@ -8980,7 +8975,6 @@
       "[D' r2 U, R]",
       "[R' U D': [R' D' R, U]]",
       "[R2 U R': [U', R' D' R]]",
-      "[D' F': [R' D' R, U2]]",
       "[z': [R' D2 R, U]]",
       "[z: [L' U2 L, D]]"
     ],
@@ -10291,7 +10285,6 @@
       "[R' U' R D: [R D' R', U2]]",
       "[x' U2 R': [R' D R, U2]]",
       "[R2 U' D' R U: [R' D R, U2]]",
-      "[U' R U R' U D: [R D R', U2]]",
       "[R' U' R U D': [R' D' R, U2]]",
       "[U' R U R' D': [U2, R' D R]]",
       "[R U D R' U D': [R D R', U2]]",
@@ -12185,7 +12178,6 @@
       "[F: [U R U', L']]",
       "[F2 R: [U, R D R']]",
       "[x' U': [R D' R', U']]",
-      "[U R U': [R' U R, D2]]",
       "[y': [U R2 U', L']]"
     ],
     "buffers": {
@@ -12380,7 +12372,6 @@
       "[R' U' R D: [U2, R D' R']]",
       "[x' U2 R': [U2, R' D R]]",
       "[R2 U' D' R U': [R' D R, U2]]",
-      "[U' R U R' U' D: [R D R', U2]]",
       "[R' U' R U' D': [R' D' R, U2]]",
       "[U' R U R' D': [R' D R, U2]]",
       "[R U D R' U' D': [R D R', U2]]",
@@ -12705,8 +12696,8 @@
   },
   "GFT": {
     "algs": [
-      "[D' R' U' D: [R D' R', U2]]",
       "[R: [R' D R D', B2]]",
+      "[D' R' U' D: [R D' R', U2]]",
       "[L: [U2, L D2 L']]",
       "[l U D': [R' D' R, U2]]",
       "[R2 D': [U2, R' D R]]",
@@ -13164,7 +13155,6 @@
       "[U D R': [F', R D' R' D]]",
       "[R' D R D: [U, R' D' R]]",
       "[R D': [B, D R' D' R]]",
-      "[z': [D, R' U R]]",
       "[L, D' R D]",
       "[U R' D R: [D, R U R']]"
     ],
@@ -13626,7 +13616,7 @@
       "[U D R D: [U, R' D' R]]",
       "[l' U D: [R' D' R, U2]]",
       "[x: [D2, R' U2 R]]",
-      "[B2, l' U2 l]",
+      "[B2, R' F2 R]",
       "[U' R B' R': [U2, R' D R]]",
       "[U: [L, D' R2 D]]"
     ],
@@ -13658,8 +13648,7 @@
   "GNP": {
     "algs": [
       "[D R' D': [R U R', D2]]",
-      "[R B R' D: [U, R' D' R]]",
-      "[U R' F': [R U R', D2]]"
+      "[R B R' D: [U, R' D' R]]"
     ],
     "buffers": {
       "UBR": [
@@ -14160,7 +14149,7 @@
       "[U D R D: [R' D' R, U]]",
       "[l' U' D: [R' D' R, U2]]",
       "l' U2 R D2 R' U2 R D2 x'",
-      "[l' U2 l, B2]",
+      "[R' F2 R, B2]",
       "[U' R B' R': [R' D R, U2]]",
       "[U: [D' R2 D, L]]"
     ],
@@ -14623,8 +14612,7 @@
   "GPN": {
     "algs": [
       "[D R' D: [R U R', D2]]",
-      "[R B R' D: [R' D' R, U]]",
-      "[U R' F': [D2, R U R']]"
+      "[R B R' D: [R' D' R, U]]"
     ],
     "buffers": {
       "UBR": [
@@ -15050,7 +15038,6 @@
       "[U R' D: [F', D' R D R']]",
       "[R' D R D: [R' D' R, U]]",
       "[D' R: [B, R' D R D']]",
-      "[z': [R' U R, D]]",
       "[D' R D, L]",
       "[U R' D R: [R U R', D]]"
     ],
@@ -15736,10 +15723,11 @@
   "GRY": {
     "algs": [
       "[R' U R U': [R' D' R, U2]]",
-      "[D' R' D R: [U', R D' R']]",
+      "[U2 R D': [R' D R, U']]",
       "[D R' D': [R D R', U']]",
       "[D R': [U, R' D2 R]]",
-      "[z' R': [U2, R' D' R]]"
+      "[z' R': [U2, R' D' R]]",
+      "[D' R' D R: [U', R D' R']]"
     ],
     "buffers": {
       "UBR": [
@@ -16888,7 +16876,6 @@
       "[F: [L', U R U']]",
       "[U: [R', U' R2 D R2 U]]",
       "[F2 R: [R D R', U]]",
-      "[U R U': [D2, R' U R]]",
       "[y': [L', U R2 U']]"
     ],
     "buffers": {
@@ -18176,10 +18163,11 @@
   "GYR": {
     "algs": [
       "[R' U R U: [R' D' R, U2]]",
-      "[D' R' D R: [R D' R', U']]",
       "[D R' D': [U', R D R']]",
+      "[U2 R D': [U', R' D R]]",
       "[D R': [R' D2 R, U]]",
-      "[z' R': [R' D' R, U2]]"
+      "[z' R': [R' D' R, U2]]",
+      "[D' R' D R: [R D' R', U']]"
     ],
     "buffers": {
       "UBR": [
@@ -18952,9 +18940,9 @@
   },
   "JAG": {
     "algs": [
-      "[R F' R': [U, R' D R]]",
       "[R F R': [U, R' D' R]]",
       "[R' D R U': [R' D' R, U2]]",
+      "[R F' R': [U, R' D R]]",
       "[R' D' R U': [R' D R, U2]]",
       "[l D: [U, R' D' R]]",
       "[l: [R D2 R', U']]",
@@ -20218,7 +20206,6 @@
       "[R': [L D' L', U']]",
       "[R U R' U' R', F]",
       "[R B R' U: [R D' R', U]]",
-      "[S: [R U R' U' R', F]]",
       "[x': [D', L' U' L]]",
       "[L: [U', R' D R]]",
       "[U2 R U R': [R' D' R, U]]",
@@ -20335,8 +20322,8 @@
       "[f' U: [R' D R, U2]]",
       "[R' D' R U' D: [R' D' R, U2]]",
       "[F' U: [R' D R, U2]]",
-      "[U' R' D': [U2, R' D R]]",
       "[U' R' U D: [R D R', U2]]",
+      "[U' R' D': [U2, R' D R]]",
       "[R U R2 U' R', F]",
       "[U x R': [R' D2 R, U2]]",
       "[U l': [R' D2 R, U2]]"
@@ -21879,8 +21866,8 @@
       "[L: [U' R' U, L]]",
       "[r: [B' R' B, L]]",
       "[U' R' F R: [U', R D' R']]",
-      "[R U: [R' D2 R, U]]",
       "[U R' U': [U', R D' R']]",
+      "[R U: [R' D2 R, U]]",
       "[D R U: [R' D R, U]]",
       "[R U D: [R' D R, U]]",
       "[x': [L', U R2 U']]",
@@ -22273,15 +22260,14 @@
   },
   "JFC": {
     "algs": [
+      "[R' U': [U', R' D' R]]",
       "[x': [D, R U' R']]",
       "[F, R B' R']",
       "[F, l U' l']",
       "x' D R U' R' D' R U l'",
-      "[R' U': [U', R' D' R]]",
       "[R': [U', L D' L']]",
       "[F, R U R' U' R']",
       "[R B R' U: [U, R D' R']]",
-      "[f: [R U R' U' R', F']]",
       "[x': [L' U' L, D']]",
       "[L: [R' D R, U']]",
       "[U2 R U R': [U, R' D' R]]",
@@ -22488,6 +22474,7 @@
       "[R2 U R': [U, R' D R]]",
       "F' R U R' U' R' F R U D R U' R' D'",
       "[R B' R' D: [U, R' D' R]]",
+      "[f' U': [R' D' R, U']]",
       "[R: [U R U', L2]]"
     ],
     "buffers": {
@@ -22603,11 +22590,11 @@
       "[D r: [U R U', L2]]",
       "[D r U: [R, U' r2 D]]",
       "[D2 R': [R' U R, D]]",
+      "[U' f: [R D' R', U']]",
       "[R' U2 R: [U', R D' R']]",
       "[U D R' F': [R U' R', D]]",
       "[U': [L2, D' R D]]",
       "[R D' R U: [D, R' U' R]]",
-      "[U' f: [R D' R', U']]",
       "[R U R' U: [D2, R U' R']]",
       "[U' R: [D', R' U' R U' R' U R]]",
       "[R2 B' R' U': [R D' R', U2]]",
@@ -22910,9 +22897,9 @@
   },
   "JGA": {
     "algs": [
+      "[R F R': [R' D' R, U]]",
       "[R' D R U: [R' D' R, U2]]",
       "[R F' R': [R' D R, U]]",
-      "[R F R': [R' D' R, U]]",
       "[R' D' R U: [R' D R, U2]]",
       "[l D: [R' D' R, U]]",
       "[l: [U', R D2 R']]",
@@ -24060,8 +24047,8 @@
       "[U' R2 D R2 U, R']",
       "r D2 L' U2 L D2 L' U2 x'",
       "[D': [U L2 U', R']]",
-      "[U R' F R U': [R' D R, U2]]",
-      "[F2, R' U R U']"
+      "[F2, R' U R U']",
+      "[U R' F R U': [R' D R, U2]]"
     ],
     "buffers": {
       "UFR": [
@@ -25724,6 +25711,7 @@
       "[z' D: [R' U2 R, D2]]",
       "D R U R' U' D' R' F' R U R U' R' F",
       "[R B' R' D: [R' D' R, U]]",
+      "[f' U': [U', R' D' R]]",
       "[z' U': [R U R', D2]]",
       "[R: [L2, U R U']]"
     ],
@@ -27552,8 +27540,8 @@
       "[R U: [U, R' D2 R]]",
       "[z U: [U, R' D' R]]",
       "[U' R' F R: [R D' R', U']]",
-      "[L: [L, U' R' U]]",
       "[U R' U': [R D' R', U']]",
+      "[L: [L, U' R' U]]",
       "[D R U: [U, R' D R]]",
       "[R U2 D: [R' D R, U']]",
       "[x': [U R2 U', L']]",
@@ -27592,9 +27580,9 @@
       "[D2 R': [D, R' U R]]",
       "[D r': [D R D', L2]]",
       "[D r' D: [R, D' r2 U]]",
+      "[U' f: [U', R D' R']]",
       "[U D R' F': [D, R U' R']]",
       "[R D' R U: [R' U' R, D]]",
-      "[U' f: [U', R D' R']]",
       "[R U R' U: [R U' R', D2]]",
       "[z R' U: [R D R', U2]]",
       "[D2: [R B' R', F']]",
@@ -28548,8 +28536,8 @@
       "[R D' R' U: [D, R U' R']]",
       "[U' D R': [U, R' D2 R]]",
       "[U: [D L2 D', R']]",
-      "[y L': [U, L' D2 L]]",
       "[U' D' R' D R: [U', R D' R']]",
+      "[y L': [U, L' D2 L]]",
       "[f' U': [R D R', U']]"
     ],
     "buffers": {
@@ -29732,6 +29720,7 @@
       "[D R D': [R' U' R, D2]]",
       "[R U R' U': [R U R', D']]",
       "[D R' U R: [R D' R', U']]",
+      "[U D' R' D': [R U' R', D2]]",
       "[U' D' R' F: [R U' R', D']]",
       "[U' D' R' D': [R U R', D2]]",
       "[x U': [R2, U' L' U]]",
@@ -30083,8 +30072,8 @@
       "[R', U' R2 D R2 U]",
       "[x: [U2, L D2 L']]",
       "[D': [R', U L2 U']]",
-      "[U R' F R U: [R' D R, U2]]",
-      "[R' U R U', F2]"
+      "[R' U R U', F2]",
+      "[U R' F R U: [R' D R, U2]]"
     ],
     "buffers": {
       "UFR": [
@@ -31766,6 +31755,7 @@
       "[D R D: [R' U' R, D2]]",
       "[R U R' U': [D', R U R']]",
       "[D R' U R: [U', R D' R']]",
+      "[U D' R' D: [R U' R', D2]]",
       "[U' D' R' F: [D', R U' R']]",
       "[U' D' R' D: [R U R', D2]]",
       "[x U': [U' L' U, R2]]",
@@ -32708,7 +32698,7 @@
     "algs": [
       "[D' R: [D2, R U R']]",
       "[R2 F' R U2 D': [R D R', U]]",
-      "[F2 D': [D', R U R']]",
+      "[R' F2: [R D' R', U']]",
       "[D' R2 D: [R' D R, U]]"
     ],
     "buffers": {
@@ -33216,7 +33206,6 @@
     "algs": [
       "[r U D L': [F2, L U' L' U]]",
       "[F2 R D': [U2, R D R']]",
-      "[F': [R2 U R2 U' R2, D2]]",
       "[R U D R' U' D': [R U R', D2]]",
       "[R' D' R U' D': [R' U' R, D2]]"
     ],
@@ -33588,7 +33577,6 @@
     "algs": [
       "[r D L' U: [F2, U' L U L']]",
       "[F2 R D': [R D R', U2]]",
-      "[F': [D2, R2 U R2 U' R2]]",
       "[R U D R' U' D: [R U R', D2]]",
       "[R' D' R U' D: [R' U' R, D2]]"
     ],
@@ -33648,7 +33636,6 @@
     "algs": [
       "[D' R': [R' U' R, D2]]",
       "[R' U R D' R': [U, R' D R]]",
-      "[R U R': [D', R' U2 R]]",
       "[D' R2 D: [R' D' R, U]]",
       "[R U R' U' D': [D', R U R']]",
       "[D L': [L' U' L, D2]]",
@@ -33896,7 +33883,7 @@
       "[D R': [D2, R' U' R]]",
       "[R' D' R: [R U R', D2]]",
       "[R2 B R' U2 D: [R' D' R, U']]",
-      "[F' U: [D2, R U' R']]",
+      "[R D R: [F2, R' U R U']]",
       "[D R2 D: [U, R' D' R]]",
       "[y' z' U': [R2, U' L' U]]"
     ],
@@ -34108,7 +34095,7 @@
   "XSM": {
     "algs": [
       "[R' U D R: [R D' R', U']]",
-      "[R U R': [R' U2 R, D2]]",
+      "[R U R' U' D': [R U R', D2]]",
       "[R2 U' R': [U2, R' D R]]",
       "[x: [U', R' F' R2 F R]]"
     ],
@@ -34198,7 +34185,6 @@
     "algs": [
       "[D' R': [D2, R' U' R]]",
       "[R' U R D' R': [R' D R, U]]",
-      "[R U R': [R' U2 R, D']]",
       "[D' R2 D: [U, R' D' R]]",
       "[R U R' U' D': [R U R', D']]",
       "[D L': [D2, L' U' L]]",
@@ -34537,7 +34523,7 @@
     "algs": [
       "[R' D' R: [D2, R U R']]",
       "[R2 B R' U D: [R' D' R, U]]",
-      "[F' U: [R U' R', D2]]",
+      "[R D R: [R' U R U', F2]]",
       "[D R': [R' U' R, D2]]",
       "[D R2 D: [R' D' R, U]]",
       "[y' z' U': [U' L' U, R2]]"
