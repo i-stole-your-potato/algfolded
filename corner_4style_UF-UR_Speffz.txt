@@ -1,0 +1,173 @@
+Corner 4-style | Speffz lettering | UF-UR parity
+162 cases (6 PLL + 156 ZBLL)
+Corner buffer: C (UFR)
+Edge swap: C <-> B (UF <-> UR); no edge flips
+Format: TARGETS | CASE | ALGORITHM
+Example: ABD = C -> A -> B -> D -> C (sticker movement)
+Sorted alphabetically by the three target letters.
+All AUFs included. Lowercase r/f = wide moves.
+Corner targets: A/E/R = UBL; B/N/Q = UBR; D/F/I = UFL.
+Source for ZBLL case IDs and base algorithms: https://cyrickyarar.github.io/zbll_site_static/
+
+ABD | Gc   | U2 R2 U' R U' R U R' U R2 U D' R U' R' D
+ABF | L22  | U R U R' U R U' R' U' L' U R U' R' L
+ABI | L12  | U2 R U' R2 F2 R U2 R U2 R' F2 U2 R U' R' U'
+ADB | Ga   | U R2 U R' U R' U' R U' R2 U' D R' U R D' U
+ADN | L48  | U M F R' F' r U R U R' U' R U R' U' R U' R'
+ADQ | L34  | U2 R' U' R U' R' U R F R' U R U' F' U2
+AFB | U9   | R U R' U R U' R' U F' R U2 R' U2 R' F R U
+AFN | T34  | R U R' U R U' R' F' U' L' U2 L U F
+AFQ | AS23 | U2 R' U2 R' D' R U2 R' D R U' R U' R' U2 R U
+AIB | T9   | U2 F U R U2 R' U R U R' F' U2
+AIN | S48  | U' R2 D' R U2 R' D R2 U R' U R U2
+AIQ | U34  | U' F' U' r' F2 r U' r' F' r2 U R' U' r' F R U
+AND | T22  | U' F' U' L' U2 L U F R U' R' U'
+ANF | U33  | U2 F U R U2 R' U R U R2 F' r U R U' r' U2
+ANI | AS47 | R2 D R' U2 R D' R2 U' R U' R' U'
+AQD | U22  | U' R2 F' R U2 R U2 R' F U' R U R' U' R U'
+AQF | S12  | U R U2 R D R' U2 R D' R' U R' U R U2 R'
+AQI | T33  | U' R' U' R U' R' U R F U' R' U2 R U F' U
+BAD | Ub   | U2 M2 U' M U2 M' U' M2 U
+BAF | U64  | U2 R' U2 R2 U R2 U R U' R U R' U' R U' R' U'
+BAI | T64  | U R U2 R' U' R U' R' U R U R' U R U2 R' U
+BDA | Gb   | U' R' U' R U D' R2 U R' U R U' R U' R2 D U'
+BDE | U21  | U R2 D' R U2 R' D U' R' U' R2 U R U R2 U2
+BDR | T21  | R U2 R' U2 R' F R U R U' R' F' U'
+BED | T61  | U2 R U' R' U2 R U R' U2 R U R' U R U' R'
+BEF | S67  | U R U R' U R U2 R'
+BEI | L67  | U' R' U' R U' R' U2 R U' R U R' U R U2 R' U
+BFA | L46  | U' R' F' R U2 R U2 R' F U' R U R' U' R U' R'
+BFE | AS11 | R2 D R' U R D' R' U R' U' R U' R' U'
+BFR | U46  | U F' r U R' U' r' F R2 U R' U R U2 R'
+BIA | L36  | U2 F R U' R' U' R U2 R' U' F' U2
+BIE | T46  | U2 R F R' U R U2 R' U R U F' R' U2
+BIR | S36  | R' D U' R' U R D' U2 R2 U R' U' R' U2
+BRD | U61  | U2 R U R' U R U2 R' U R U2 R' U' R U' R'
+BRF | L61  | R2 U R' U R' U' R U' R' U' R U R U' R2
+BRI | AS65 | L' U' L2 U L2 U L2 U2 L2 U2 L
+DAB | Ua   | U' M2 U M U2 M' U M2 U2
+DAN | T66  | L' U2 L U L' U L U R' U' R U' R' U2 R
+DAQ | U66  | U R U2 R2 U' R2 U' R' U R' U' R U R' U R U2
+DBA | Gd   | R U R' U' D R2 U' R U' R' U R' U R2 D' U2
+DBE | T10  | U R U R' U' R' F' R U2 R U2 R' F
+DBR | U10  | U2 R U2 R' U R U R2 D' r U2 r' D R2 U' R' U2
+DEB | U62  | R U R' U' R U' R' U2 R U' R' U2 R U R' U2
+DEN | S63  | U R U R2 U' R2 U' R2 U2 R2 U2 R' U'
+DEQ | L66  | U' R2 U' R U' R U R' U R U R' U' R' U R2 U
+DNA | L24  | U R U R' F' U' L' U2 L U F U
+DNE | AS35 | U' R U D' R U' R' D U2 R2 U' R U R U'
+DNR | T45  | U2 R' U' R' D' R U R' D R U' R U' R' U2 R U
+DQA | L10  | U R' U R U' R' U F' R U2 R' U2 R' F R2 U
+DQE | U45  | F R' F' r U R U' r' L' U' L U' L' U2 L U'
+DQR | S24  | U' R2 D' R U' R' D R U' R U R' U R U2
+DRB | T62  | R U R' U R U2 R' U' R U2 R' U' R U' R' U2
+DRN | L63  | R U R' U R U2 R' U R' U' R U' R' U2 R
+DRQ | AS68 | L' U' L U' L' U2 L U'
+EBD | L33  | F' R U2 R' U2 R' F R U R U' R' U'
+EBF | Pi22 | r' U r U r' U' r U R2 F R F' R U'
+EBI | Pi33 | U2 R' F R F' r U R' U R U2 r' U' R U' R' U'
+EDB | L9   | U R' U' R2 D r' U2 r D' R2 U R U R' U2 R U'
+EDN | Pi9  | R U R' U R U' R' U' R' F' R U2 R U2 R' F U'
+EDQ | Pi34 | U L' U R U' L U R2 U' R U' R' U2 R U
+EFB | S23  | U R U R' U R U' R D R' U' R D' R2
+EFN | S9   | U R U R' U' R U R2 D' R U R' D R U R U2 R' U
+EFQ | H22  | U R U R' U R U r' F R' F' r U
+EIB | U48  | U2 R F U' R' U' R U2 R' U' R F' R' U2
+EIN | S34  | R' U2 R U R' U' R' D' r U2 r' D R2 U'
+EIQ | T23  | U2 R U' r' U2 F' U2 F U2 M'
+END | S33  | U' R' U' R' U' R F U' R' U2 R U F' R
+ENF | S47  | U2 R2 F R U R U' R' F' R U' R' U R U'
+ENI | H12  | U' F U' R U2 R' U2 R U' R' U' R U R' U F' U
+EQD | T47  | U' r U R' U' r' F R F' R' U2 R U R' U R U2
+EQF | S22  | U R U R' U R' D' R U R' D R U' R U2 R'
+EQI | U12  | U R U' R' U R U R' U2 R' D' R U R' D R2 U R' U
+FAB | T63  | U R U R' U R U' R' U R' U' R2 U' R2 U2 R U2
+FAN | H36  | U R U2 R' U' R U R' U' R U' R'
+FAQ | Pi68 | U' R' U2 R2 U R2 U R2 U2 R'
+FBA | T24  | L' R U R' U' L U R U R' U' R U' R' U'
+FBE | H23  | U R' F R' F' R2 U' r' U r U' r' U' r
+FBR | Pi35 | R2 F2 R2 U' R' U' R' F2 R2 U R' F2 R U2
+FEB | AS66 | R U2 R' U' R U' R' U'
+FEN | Pi63 | U R U2 R' U2 R U' R' U2 R U' R' U2 R U R' U'
+FEQ | AS62 | U R' U' R U R U2 R' U' R U' R' U R' U R
+FNA | U35  | U2 r U R' U' r' F R2 U' R' U' R U2 R' U' F' U2
+FNE | AS24 | U R' U' R U R' F R U R' U' R' F' R2 U2
+FNR | L35  | R' U' R' D' R U2 R' D R U R U' R' U' R U'
+FQA | AS45 | R U2 R' U' R U' R D R' U2 R D' R' U2 R' U'
+FQE | AS10 | R U2 R' U R' D' R U' R' D R U' R U' R' U'
+FQR | Pi24 | U2 R U' L' U R' U L U L' U L
+FRB | L68  | R2 U R' U' R' U R U R' U R U' R U' R2
+FRN | U68  | U' R' U' R U' R U2 R2 U' R2 U' R2 U R U'
+FRQ | AS63 | U2 S' r U2 R' U' R U' r' U2 S U'
+IAB | U63  | U' R U2 R' U' R U' R' U' R U R' U R U2 R' U'
+IAN | Pi62 | R' U2 R U R' U R2 U R' U R U2 R' U
+IAQ | H34  | U' R' U' R U' R' U R U' R' U2 R U2
+IBA | U24  | U R U R' U2 F2 R U2 R' U2 R' F2 R2 U R' U2
+IBE | Pi45 | U R U R' U R U2 R' U' R U' L' U R' U' L U2
+IBR | H10  | R' U2 R U2 R2 F' R U R U' R' F U R U2
+IEB | L62  | U' R U2 R' U' R U' R' U R' U2 R U R' U R U
+IEN | S62  | R U R' U R U' R' U R' U' R2 U' R' U R' U R U
+IEQ | T68  | U2 R U R2 U' R2 U' R2 U2 R U' R U' R'
+INA | S10  | U R U R' U R2 D R' U2 R D' R2
+INE | Pi10 | U' F U' R U' R' U R U R' U2 R U2 R' U F' U
+INR | S35  | U2 R2 D r' U2 r D' R' U' R' U R U2 R' U
+IQA | T35  | U' F U' R' U2 R U F' R' U' R U R' U R U
+IQE | L45  | U' R U' R2 D' R U' R' D R U2 R U' R' U' R U R' U'
+IQR | S45  | F R U R' U' R' F' R U2 R U' R' U R U2 R' U'
+IRB | S68  | U2 R' U2 R2 U2 R2 U' R2 U' R2 U R U2
+IRN | S66  | U' R U R2 F' R U2 R U' R' U' R' F R2 U' R'
+IRQ | Pi66 | R U2 R2 U' R2 U R2 U' R2 U' R' U' R' U2 R
+NAD | U65  | R' U2 R U R' U R U R' U' R U' R' U2 R U2
+NAF | H33  | R U R' U R U' R' U R U2 R' U'
+NAI | Pi67 | U' R U2 R' U' R U' R2 U' R U' R' U2 R
+NDA | U11  | R U R' U R U' R' U R U' R' U' L' U R U' R' L U'
+NDE | H11  | U2 f R2 S' U' R2 U' R2 U R2 F' U2
+NDR | Pi36 | U2 R' F2 R U2 R U2 R' F2 U' R U' R' U'
+NED | AS67 | U R U2 R2 U2 R2 U R2 U R2 U' R' U'
+NEF | Pi65 | U2 r U2 R2 F R F' R' F R F' R U2 r' U
+NEI | AS64 | U' R' U' R U' R U R2 U R U' R U R' U' R U' R'
+NFA | T36  | U' L' U2 R U2 R' U2 L U R U R' U' R U' R'
+NFE | AS46 | U2 R' U' R U' R' U2 R U R2 D R' U2 R D' R' U2 R'
+NFR | L11  | R' U R2 D R' U R D' R' U2 R' U R U R' U' R U2
+NIA | AS21 | U2 R' U' R U' R2 D' R U2 R' D R2 U
+NIE | AS36 | U R2 D' r U2 r' D R U R U' R' U2 R
+NIR | Pi11 | U2 R F U R2 U2 R2 U R2 U R2 F' R' U2
+NRD | L65  | R' U2 R U R' U R U' R U2 R' U' R U' R'
+NRF | T67  | U R' U' R2 U R2 U R2 U2 R' U R' U R U
+NRI | AS61 | R U R2 F' R U R U R' U2 R' F R2 U' R' U
+QAD | T65  | U2 R' U' R U' R' U R U' R U R2 U R2 U2 R' U'
+QAF | Pi61 | R U2 R2 U' R2 U' R2 U2 R U
+QAI | H35  | U2 R' U2 R U R' U' R U R' U R U
+QDA | T11  | U2 F U R' U' R F' R' U' R U R' U R U2
+QDE | Pi46 | U' R' U2 R U R' U R2 U' r' F R' F' r U'
+QDR | H24  | U2 R U R2 F R F' r U' r' U r U r' U
+QED | L64  | U' R2 U' R U R U' R' U' R U' R' U R' U R2 U
+QEF | S65  | U S' r' U2 R U R' U r U2 S U2
+QEI | U67  | R U R' U R' U2 R2 U R2 U R2 U' R' U2
+QFA | S46  | U' R' U2 R U R' U R' D' R U2 R' D R U2 R U2
+QFE | Pi21 | U' L' U R U' L U' R' U' R U' R' U'
+QFR | S21  | U' R' U2 R U' R D R' U R D' R' U R' U R U2
+QIA | U36  | U' F U R U2 R' U R U2 R' U' R' F' R U2 R U2 R' U
+QIE | L21  | U' R U R D R' U2 R D' R' U' R' U R U R' U2
+QIR | S11  | U2 R U R2 F' R U2 R U2 R' F R U' R' U'
+QRD | S64  | U L' U2 L U L' U L
+QRF | S61  | U2 R U R' U' R' U2 R U R' U R U' R U' R' U
+QRI | Pi64 | U2 R' U2 R U2 R' U R U2 R' U R U2 R' U' R U2
+RBD | L47  | U R' U R' D' R U R' U2 R U R' U D R U' R U'
+RBF | Pi47 | R U' L' U R' U' L2 U L' U L U2 L' U2
+RBI | Pi12 | U2 R' U' F' R U R' U' R' F R2 U2 R' U2 R
+RDB | L23  | U F R U R' U' R' F' R U2 R U2 R'
+RDN | Pi48 | U R U R' U F2 R U2 R' U2 R' F2 R U2
+RDQ | Pi23 | U' r U' r' U' r U r' F R' F' R2 U' R' U2
+RFB | T48  | R U2 R' U' R U' R2 F' r U R U' r' F U'
+RFN | U23  | U2 R' U R U' R' U' R U2 R D R' U' R D' R2 U' R
+RFQ | AS9  | U2 R' U' R U' R' U R' D' R U' R' D R U2 R U
+RIB | AS34 | U2 R U R U' R2 D U2 R' U' R U D' R
+RIN | H9   | U2 R F R2 U' R2 U' R2 U2 R2 U' F' R' U2
+RIQ | AS48 | U2 F R U R2 U2 R2 U R2 U R F' U2
+RND | U47  | U' R' U2 R U R D R' U' R D' R' U R' U R U2
+RNF | T12  | U R' U R U R' U' R' D' R U2 R' D R U R
+RNI | AS33 | U' R U2 R' U' R U R D r' U2 r D' R2 U2
+RQD | AS12 | U2 R' U' R U' R' U R' D' R U R' D R2 U
+RQF | H21  | U2 R' U' R U' R' U' L U' R U L'
+RQI | AS22 | R U2 R' U' F' r U R' U' r' F R2 U' R' U'

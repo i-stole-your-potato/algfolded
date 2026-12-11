@@ -1,0 +1,188 @@
+﻿四步邊塊 5-style 公式庫｜Speffz lettering
+================================================================
+共 96 條不同公式 / 96 種不同置換（正向 48、逆向 48）。
+計步：STM；允許 U D L R F B M E S 的 90°、180° 轉動；不含寬轉、整顆旋轉。
+公式由左至右執行。字母循環代表貼紙實際移動方向：ABCDE = A→B→C→D→E→A。
+每條公式列出同一組五個邊塊的兩個互補貼紙循環，不是兩個獨立的 5-style。
+驗證：窮舉 27^4 = 531,441 個四步序列；僅保留五個邊塊循環、其他貼紙全部復原者。
+其中 40 條適用 UF (C) buffer，文末另附依 memo 排序的索引。
+
+Speffz 邊塊對照：
+  A=UB  B=UR  C=UF  D=UL
+  E=LU  F=LF  G=LD  H=LB
+  I=FU  J=FR  K=FD  L=FL
+  M=RU  N=RB  O=RD  P=RF
+  Q=BU  R=BL  S=BD  T=BR
+  U=DF  V=DR  W=DB  X=DL
+
+一、完整公式（依原表排序）
+
+No.   Cycle 1   Cycle 2   Commutator     Algorithm
+----------------------------------------------------------------
+
+[M, U] 相關公式
+001   CBEWQ     IMDSA     [M,U]          M U M' U'
+002   CQWEB     IASDM     [U,M]          U M U' M'
+003   CDMWQ     IEBSA     [M,U']         M U' M' U
+004   CQWMD     IASBE     [U',M]         U' M U M'
+005   CQEBK     IADMU     [M',U]         M' U M U'
+006   CKBEQ     IUMDA     [U,M']         U M' U' M
+007   CQMDK     IABEU     [M',U']        M' U' M U
+008   CKDMQ     IUEBA     [U',M']        U' M' U M
+
+[M, D] 相關公式
+009   CKWVG     IUSOX     [M,D]          M D M' D'
+010   CGVWK     IXOSU     [D,M]          D M D' M'
+011   CKWXO     IUSGV     [M,D']         M D' M' D
+012   COXWK     IVGSU     [D',M]         D' M D M'
+013   ASUXO     QWKGV     [M',D]         M' D M D'
+014   AOXUS     QVGKW     [D,M']         D M' D' M
+015   ASUVG     QWKOX     [M',D']        M' D' M D
+016   AGVUS     QXOKW     [D',M']        D' M' D M
+
+[M, F] 相關公式
+017   CKJFQ     IUPLA     [M,F]          M F M' F'
+018   CQFJK     IALPU     [F,M]          F M F' M'
+019   CKLPQ     IUFJA     [M,F']         M F' M' F
+020   CQPLK     IAJFU     [F',M]         F' M F M'
+021   CFJWK     ILPSU     [M',F]         M' F M F'
+022   CKWJF     IUSPL     [F,M']         F M' F' M
+023   CPLWK     IJFSU     [M',F']        M' F' M F
+024   CKWLP     IUSFJ     [F',M']        F' M' F M
+
+[M, B] 相關公式
+025   ANRUS     QTHKW     [M,B]          M B M' B'
+026   ASURN     QWKHT     [B,M]          B M B' M'
+027   AHTUS     QRNKW     [M,B']         M B' M' B
+028   ASUTH     QWKNR     [B',M]         B' M B M'
+029   CQWHT     IASRN     [M',B]         M' B M B'
+030   CTHWQ     INRSA     [B,M']         B M' B' M
+031   CQWNR     IASTH     [M',B']        M' B' M B
+032   CRNWQ     IHTSA     [B',M']        B' M' B M
+
+[E, L] 相關公式
+033   DGTHL     EXNRF     [E,L]          E L E' L'
+034   DLHTG     EFRNX     [L,E]          L E L' E'
+035   DNRFG     ETHLX     [E,L']         E L' E' L
+036   DGFRN     EXLHT     [L',E]         L' E L E'
+037   DPLHG     EJFRX     [E',L]         E' L E L'
+038   DGHLP     EXRFJ     [L,E']         L E' L' E
+039   DGJFR     EXPLH     [E',L']        E' L' E L
+040   DRFJG     EHLPX     [L',E']        L' E' L E
+
+[E, R] 相關公式
+041   BOLPT     MVFJN     [E,R]          E R E' R'
+042   BTPLO     MNJFV     [R,E]          R E R' E'
+043   BFJNO     MLPTV     [E,R']         E R' E' R
+044   BONJF     MVTPL     [R',E]         R' E R E'
+045   BHTPO     MRNJV     [E',R]         E' R E R'
+046   BOPTH     MVJNR     [R,E']         R E' R' E
+047   BORNJ     MVHTP     [E',R']        E' R' E R
+048   BJNRO     MPTHV     [R',E']        R' E' R E
+
+[E, F] 相關公式
+049   CKHLP     IURFJ     [E,F]          E F E' F'
+050   CPLHK     IJFRU     [F,E]          F E F' E'
+051   CRFJK     IHLPU     [E,F']         E F' E' F
+052   CKJFR     IUPLH     [F',E]         F' E F E'
+053   CTPLK     INJFU     [E',F]         E' F E F'
+054   CKLPT     IUFJN     [F,E']         F E' F' E
+055   CKNJF     IUTPL     [E',F']        E' F' E F
+056   CFJNK     ILPTU     [F',E']        F' E' F E
+
+[E, B] 相關公式
+057   ASPTH     QWJNR     [E,B]          E B E' B'
+058   AHTPS     QRNJW     [B,E]          B E B' E'
+059   AJNRS     QPTHW     [E,B']         E B' E' B
+060   ASRNJ     QWHTP     [B',E]         B' E B E'
+061   ALHTS     QFRNW     [E',B]         E' B E B'
+062   ASTHL     QWNRF     [B,E']         B E' B' E
+063   ASFRN     QWLHT     [E',B']        E' B' E B
+064   ANRFS     QTHLW     [B',E']        B' E' B E
+
+[S, U] 相關公式
+065   CGDMQ     IXEBA     [S,U]          S U S' U'
+066   CQMDG     IABEX     [U,S]          U S U' S'
+067   CQXEB     IAGDM     [S,U']         S U' S' U
+068   CBEXQ     IMDGA     [U',S]         U' S U S'
+069   CQVMD     IAOBE     [S',U]         S' U S U'
+070   CDMVQ     IEBOA     [U,S']         U S' U' S
+071   COBEQ     IVMDA     [S',U']        S' U' S U
+072   CQEBO     IADMV     [U',S']        U' S' U S
+
+[S, D] 相關公式
+073   BOXWK     MVGSU     [S,D]          S D S' D'
+074   BKWXO     MUSGV     [D,S]          D S D' S'
+075   BOXUS     MVGKW     [S,D']         S D' S' D
+076   BSUXO     MWKGV     [D',S]         D' S D S'
+077   DGVUS     EXOKW     [S',D]         S' D S D'
+078   DSUVG     EWKOX     [D,S']         D S' D' S
+079   DGVWK     EXOSU     [S',D']        S' D' S D
+080   DKWVG     EUSOX     [D',S']        D' S' D S
+
+[S, L] 相關公式
+081   DRFVG     EHLOX     [S,L]          S L S' L'
+082   DGVFR     EXOLH     [L,S]          L S L' S'
+083   DLHVG     EFROX     [S,L']         S L' S' L
+084   DGVHL     EXORF     [L',S]         L' S L S'
+085   BEXLH     MDGFR     [S',L]         S' L S L'
+086   BHLXE     MRFGD     [L,S']         L S' L' S
+087   BEXRF     MDGHL     [S',L']        S' L' S L
+088   BFRXE     MLHGD     [L',S']        L' S' L S
+
+[S, R] 相關公式
+089   BONJE     MVTPD     [S,R]          S R S' R'
+090   BEJNO     MDPTV     [R,S]          R S R' S'
+091   BOPTE     MVJND     [S,R']         S R' S' R
+092   BETPO     MDNJV     [R',S]         R' S R S'
+093   BJNXO     MPTGV     [S',R]         S' R S R'
+094   BOXNJ     MVGTP     [R,S']         R S' R' S
+095   BTPXO     MNJGV     [S',R']        S' R' S R
+096   BOXPT     MVGJN     [R',S']        R' S' R S
+
+二、UF (C) Buffer 專用索引（40 條，依 memo 排序）
+
+Memo 為四個目標字母，不包含 buffer C。
+
+Memo    Algorithm        Commutator     No.
+--------------------------------------------------------
+BEWQ    M U M' U'        [M,U]          001
+BEXQ    U' S U S'        [U',S]         068
+DMVQ    U S' U' S        [U,S']         070
+DMWQ    M U' M' U        [M,U']         003
+FJNK    F' E' F E        [F',E']        056
+FJWK    M' F M F'        [M',F]         021
+GDMQ    S U S' U'        [S,U]          065
+GVWK    D M D' M'        [D,M]          010
+KBEQ    U M' U' M        [U,M']         006
+KDMQ    U' M' U M        [U',M']        008
+KHLP    E F E' F'        [E,F]          049
+KJFQ    M F M' F'        [M,F]          017
+KJFR    F' E F E'        [F',E]         052
+KLPQ    M F' M' F        [M,F']         019
+KLPT    F E' F' E        [F,E']         054
+KNJF    E' F' E F        [E',F']        055
+KWJF    F M' F' M        [F,M']         022
+KWLP    F' M' F M        [F',M']        024
+KWVG    M D M' D'        [M,D]          009
+KWXO    M D' M' D        [M,D']         011
+OBEQ    S' U' S U        [S',U']        071
+OXWK    D' M D M'        [D',M]         012
+PLHK    F E F' E'        [F,E]          050
+PLWK    M' F' M F        [M',F']        023
+QEBK    M' U M U'        [M',U]         005
+QEBO    U' S' U S        [U',S']        072
+QFJK    F M F' M'        [F,M]          018
+QMDG    U S U' S'        [U,S]          066
+QMDK    M' U' M U        [M',U']        007
+QPLK    F' M F M'        [F',M]         020
+QVMD    S' U S U'        [S',U]         069
+QWEB    U M U' M'        [U,M]          002
+QWHT    M' B M B'        [M',B]         029
+QWMD    U' M U M'        [U',M]         004
+QWNR    M' B' M B        [M',B']        031
+QXEB    S U' S' U        [S,U']         067
+RFJK    E F' E' F        [E,F']         051
+RNWQ    B' M' B M        [B',M']        032
+THWQ    B M' B' M        [B,M']         030
+TPLK    E' F E F'        [E',F]         053

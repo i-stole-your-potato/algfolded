@@ -4,7 +4,7 @@ A timer-based trainer for **blindfolded (BLD) speedcubing algorithms**.
 
 Algfolded is a general BLD **algset** trainer: it hosts several algorithm sets side by side, each with its own cases, scrambles and independent progress. Pick a set, select the cases you want, and drill them with a timer, spaced-repetition-style case selection, per-case notes and optional smart-cube tracking.
 
-This repository is a fork of [tobipch's Algfolded](https://github.com/tobipch/algfolded). Algfolded itself was forked from [Roman Strakhov's ZBLL Trainer](https://github.com/Roman-/zbll), originally adapted with permission from the original author. Algorithm data is sourced from [blddb](https://github.com/nbwzx/blddb).
+This repository is a fork of [tobipch's Algfolded](https://github.com/tobipch/algfolded). Algfolded itself was forked from [Roman Strakhov's ZBLL Trainer](https://github.com/Roman-/zbll), originally adapted with permission from the original author. The original sets use [blddb](https://github.com/nbwzx/blddb) data. The 4-style and 5-style sets use the Speffz text files in this repository.
 
 ## Changes in this fork
 
@@ -41,6 +41,11 @@ Switch between sets from the picker on the selection page. Each set keeps its **
 | **LTCT** (Last Target Corner Twist) | 252 | The final corner-twist case at the end of a corners BLD solve |
 | **T2C** (Twisted 2 Corners) | 126 | "Two corners left and your buffer is twisted": LTCT cases of the non-UFR buffers whose twisted corner is UFR, solved as a 3-target sequence from the next buffer |
 | **Parities** | 813 | Corner parity algs that swap the corner buffer with a target and two edges with each other (memo swap / pseudo swap), grouped by buffer → edge swap → target letter |
+| **Corner 4 Style** | 162 | UFR corner 4-cycles combined with a UF↔UR edge swap |
+| **Edge 5 Style (4 Mover)** | 96 | Edge 5-cycles with a four-move STM solution, grouped by edge buffer |
+| **Edge 5 Style (6 Mover)** | 1728 | Edge 5-cycles with a six-move STM solution using outer and slice turns, with wide-turn alternatives where available, grouped by edge buffer |
+
+The two Edge 5 Style counts refer to distinct physical permutations. Each permutation is listed under all five of its eligible buffers, with targets starting at the selected buffer. All three sets use the inverse of the first algorithm as their scramble.
 
 Because the app is set-agnostic, adding a new set is essentially "a data file + a small descriptor" (see `src/algsets/`).
 
@@ -166,6 +171,6 @@ node scripts/generate_parity_scrambles.mjs
 node scripts/verify_parity_scrambles.mjs
 ```
 
-The sets are fully data-driven from [blddb](https://github.com/nbwzx/blddb): every case is decoded by cube geometry and re-expressed from each configurable buffer, so the `fetch_blddb_*.mjs` scripts double as importers (they only update `algs`/`buffers`, leaving scrambles intact).
+The original sets are data-driven from [blddb](https://github.com/nbwzx/blddb): every case is decoded by cube geometry and re-expressed from each configurable buffer, so the `fetch_blddb_*.mjs` scripts double as importers (they only update `algs`/`buffers`, leaving scrambles intact).
 
-A GitHub Action (`.github/workflows/update-algs.yml`) refreshes **all** sets' algorithms from blddb weekly and opens a PR when they change.
+A GitHub Action (`.github/workflows/update-algs.yml`) refreshes the BLDDB sets weekly and opens a PR when they change. The three style sets are read directly from their checked-in source files.
