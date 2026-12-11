@@ -42,7 +42,7 @@ Switch between sets from the picker on the selection page. Each set keeps its **
 | **T2C** (Twisted 2 Corners) | 126 | "Two corners left and your buffer is twisted": LTCT cases of the non-UFR buffers whose twisted corner is UFR, solved as a 3-target sequence from the next buffer |
 | **Parities** | 813 | Corner parity algs that swap the corner buffer with a target and two edges with each other (memo swap / pseudo swap), grouped by buffer → edge swap → target letter |
 | **Corner 4 Style (ZBLL & PLL)** | 162 | UFR corner 4-cycles with a UF↔UR edge swap, grouped by first target letter |
-| **Corner 4 Style (2 gen F2Ls)** | 14 | Two-generator UFR corner 4-cycles with a UF↔UR edge swap, grouped by first target letter |
+| **Corner 4 Style (2-gen F2L)** | 14 | Two-generator UFR corner 4-cycles with a UF↔UR edge swap, grouped by first target letter |
 | **Edge 5 Style (4 Mover)** | 96 | Edge 5-cycles with a four-move STM solution, grouped by edge buffer |
 | **Edge 5 Style (6 Mover)** | 1728 | Edge 5-cycles with a six-move STM solution using outer and slice turns, with wide-turn alternatives where available, grouped by edge buffer |
 
