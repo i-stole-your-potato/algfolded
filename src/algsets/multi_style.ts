@@ -1,6 +1,7 @@
 import type { AlgCase, Algset, AlgsetLevel } from '@/algsets/types'
 import type { ToLetter } from '@/helpers/helpers'
 import { DEFAULT_EDGE_BUFFER_ORDER, SPEFFZ } from '@/algsets/commutators'
+import { parseRaw } from '@/algsets/load_json'
 
 const SEP = '·'
 const stickersByLetter = (length: number) => new Map(
@@ -20,9 +21,9 @@ const levels: AlgsetLevel[] = [
   { id: 'case', display: (v, ctx) => ({ primary: lettersOf(v, ctx.toLetter) }) },
 ]
 
-const cycleCase = (cycle: string[], algs: string[]): AlgCase => ({
+const cycleCase = (cycle: string[], algs: string[], group = cycle[0]): AlgCase => ({
   id: cycle.join(' '),
-  path: [cycle[0], cycle.slice(1).join(SEP)],
+  path: [group, cycle.slice(1).join(SEP)],
   algs,
   scrambles: [], // makeScramble() uses the inverse of the first algorithm.
 })
@@ -34,14 +35,39 @@ const caseDisplay = {
   caseSecondary: (c: AlgCase) => c.id.replaceAll(' ', '-'),
 }
 
-export const corner4Style: Algset = {
+const cornerCase = (memo: string, alg: string): AlgCase => {
+  const targets = decode(memo, corners)
+  return cycleCase(['UFR', ...targets], [alg.trim()], targets[0])
+}
+
+const corner4Display = {
   ...caseDisplay,
+  levels: [
+    { id: 'firstLetter', display: (v, ctx) => ({ primary: ctx.toLetter(v) }) },
+    levels[1],
+  ] satisfies AlgsetLevel[],
+  caseSecondary: (c: AlgCase) => c.id.replaceAll(' ', '-') + ' · UF↔UR',
+  statsGroupFilter: true,
+}
+
+export const corner4Style: Algset = {
+  ...corner4Display,
   id: 'corner4Style',
   name: 'algset.corner4Style',
   load: () => import('../../corner_4style_UF-UR_Speffz.txt?raw').then(m => m.default),
   derive: (raw) => Array.from((raw as string).matchAll(/^([A-X]{3}) +\|[^|\r\n]+\| *([^\r\n]+)$/gm),
-    ([, memo, alg]) => cycleCase(['UFR', ...decode(memo, corners)], [alg.trim()])),
-  caseSecondary: (c) => c.id.replaceAll(' ', '-') + ' · UF↔UR',
+    ([, memo, alg]) => cornerCase(memo, alg)),
+}
+
+export const corner4Style2GenF2Ls: Algset = {
+  ...corner4Display,
+  id: 'corner4Style2GenF2Ls',
+  name: 'algset.corner4Style2GenF2Ls',
+  load: () => import('@/assets/corner_4style_2gen_f2ls.json?raw')
+    .then(m => parseRaw<Record<string, string>>(m.default)),
+  derive: (raw) => Object.entries(raw as Record<string, string>)
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([memo, alg]) => cornerCase(memo, alg)),
 }
 
 interface EdgeCycle {

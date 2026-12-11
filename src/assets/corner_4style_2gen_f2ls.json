@@ -1,0 +1,16 @@
+{
+  "PIE": "U' R U2 R' U R U R' U2",
+  "EIP": "U2 R U' R' U' R U2 R' U",
+  "EUF": "L' U L U2 L' U L U",
+  "FUE": "U' L' U' L U2 L' U' L",
+  "GNR": "U2 L' U2 L U' L' U' L U",
+  "RNG": "U' L' U L U L' U2 L U2",
+  "EWF": "U2 R' U R U2 R' U R U'",
+  "FWE": "U R' U' R U2 R' U' R U2",
+  "ONR": "R' U2 R U' R' U' R U'",
+  "RNO": "U R' U R U R' U2 R",
+  "QXR": "L U L' U2 L U L' U",
+  "RXQ": "U' L U' L' U2 L U' L'",
+  "HIE": "U L U2 L' U L U L'",
+  "EIH": "L U' L' U' L U2 L' U'"
+}
